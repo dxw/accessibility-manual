@@ -8,10 +8,10 @@ GIT
 GEM
   remote: https://rubygems.org/
   specs:
-    Ascii85 (2.0.1)
+    Ascii85 (2.0.2)
     addressable (2.10.0)
       public_suffix (>= 2.0.2, < 8.0)
-    afm (1.0.0)
+    afm (1.0.1)
     async (2.41.0)
       console (~> 1.29)
       fiber-annotation
@@ -35,9 +35,7 @@ GEM
       ffi (>= 1.15.0)
       logger
     eventmachine (1.2.7)
-    ffi (1.17.4-arm64-darwin)
-    ffi (1.17.4-x86_64-darwin)
-    ffi (1.17.4-x86_64-linux-gnu)
+    ffi (1.17.4)
     fiber-annotation (0.2.0)
     fiber-local (1.1.0)
       fiber-storage
@@ -50,7 +48,7 @@ GEM
     google-protobuf (4.37.0-x86_64-linux-gnu)
       rake (~> 13.3)
     hashery (2.1.2)
-    html-proofer (5.2.3)
+    html-proofer (5.2.4)
       addressable (~> 2.3)
       async (~> 2.1)
       benchmark (~> 0.5)
@@ -141,7 +139,7 @@ GEM
     unicode-display_width (2.6.0)
     webrick (1.9.2)
     yell (2.2.2)
-    zeitwerk (2.8.3)
+    zeitwerk (2.8.4)
 
 PLATFORMS
   arm64-darwin-22
